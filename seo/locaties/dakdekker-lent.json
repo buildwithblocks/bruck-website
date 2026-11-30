@@ -1,0 +1,49 @@
+{
+  "slug": "dakdekker-lent",
+  "plaats": "Lent",
+  "volgorde": 11,
+  "seo": {
+    "title": "Dakdekker Lent: pannendaken en EPDM | Brück Dak en Zinkwerk",
+    "description": "Dakdekker in Lent: Brück Dak en Zinkwerk uit Ooij vervangt dakpannen en zinkwerk, legt EPDM op platte daken en zoekt lekkages op. Doe de gratis dakscan."
+  },
+  "h1": "Dakdekker<br>Lent",
+  "heroIntro": "Lent ligt aan de overkant van de Waal, tegenover Nijmegen. Nicky van Brück Dak en Zinkwerk uit Ooij komt zelf kijken en doet het werk ook zelf.",
+  "heroImg": "img/drone-pannendak-straatzijde.jpg",
+  "label": "Dakdekker Lent",
+  "introTitel": "Dakwerk in Lent",
+  "alineas": [
+    "Lent is een stadsdeel van Nijmegen aan de noordkant van de Waal. Er staan woningen uit verschillende tijden: in Oud-Lent oudere huizen, in de Waalsprong nieuwere woningen. Veel van die huizen hebben een pannendak met een plat dak van een aanbouw of dakkapel ernaast.",
+    "Bij oudere daken vervangen we <a href=\"/dakpannen\">dakpannen</a>, folie en panlatten en maken we nieuw <a href=\"/zinkwerken\">zinkwerk</a> op maat. Plat dak van een aanbouw of dakkapel? Daar leggen we <a href=\"/epdm\">EPDM</a> op, met nette randen en afvoeren.",
+    "Lekt het ergens? Dan zoeken we eerst waar het water binnenkomt, voor we iets repareren. Zie je een vlek of drup, bekijk dan de pagina over <a href=\"/lekkages\">lekkages</a>. Wil je meteen weten hoe je dak ervoor staat? Doe de gratis <a href=\"/dakscan\">dakscan</a>."
+  ],
+  "img": "img/epdm-plat-dak-pannen.jpg",
+  "imgAlt": "Nieuw zwart pannendak met schoorstenen en een plat dak met EPDM ernaast, op een steiger gefotografeerd",
+  "faqTitel": "Vragen over je dak<br>in Lent",
+  "faq": [
+    {
+      "vraag": "Werken jullie in Lent?",
+      "antwoord": "Ja. Brück Dak en Zinkwerk zit in Ooij, aan de overkant van de Waal. Nicky komt ook in Lent kijken."
+    },
+    {
+      "vraag": "Wat kost een inspectie van mijn dak?",
+      "antwoord": "Niets. Nicky komt gratis en vrijblijvend kijken en vertelt je wat er nodig is. Daarna krijg je een offerte als je dat wilt."
+    },
+    {
+      "vraag": "Krijg ik garantie op het werk?",
+      "antwoord": "Ja, je krijgt 10 jaar garantie op het uitgevoerde werk."
+    },
+    {
+      "vraag": "Kan ik subsidie krijgen voor dakisolatie?",
+      "antwoord": "Vaak wel, via de ISDE. Met de subsidiecheck zie je in een minuut wat je ongeveer terugkrijgt."
+    },
+    {
+      "vraag": "Kunnen jullie het platte dak van mijn aanbouw of dakkapel vervangen?",
+      "antwoord": "Ja. We halen de oude bedekking weg als dat nodig is en leggen nieuwe bitumen of EPDM, met nette randen en afvoeren."
+    },
+    {
+      "vraag": "Wat doe ik bij een lekkage in Lent?",
+      "antwoord": "App of bel Nicky. Een foto van de vlek of de plek waar het lekt helpt, dan kan hij alvast meekijken."
+    }
+  ],
+  "heroAlt": "Woning met pannendak en zonnepanelen, van boven gezien, aan een straat met bomen"
+}
