@@ -1,0 +1,45 @@
+{
+  "slug": "dakdekker-beuningen",
+  "plaats": "Beuningen",
+  "volgorde": 14,
+  "seo": {
+    "title": "Dakdekker Beuningen: dak en zinkwerk | Brück Dak en Zinkwerk",
+    "description": "Dakdekker voor Beuningen: Brück Dak en Zinkwerk uit Ooij vervangt dakpannen en dakgoten, legt EPDM op platte daken en zoekt lekkages op. Doe de dakscan."
+  },
+  "h1": "Dakdekker<br>Beuningen",
+  "heroIntro": "Woon je in Beuningen, ten westen van Nijmegen? Nicky van Brück Dak en Zinkwerk uit Ooij komt zelf kijken en doet het werk ook zelf.",
+  "heroImg": "img/drone-dak-folie-panlatten.jpg",
+  "label": "Dakdekker Beuningen",
+  "introTitel": "Dakwerk in Beuningen",
+  "alineas": [
+    "Beuningen ligt ten westen van Nijmegen. Bij een nieuw pannendak halen we eerst de oude pannen eraf, leggen we nieuwe folie en panlatten en pas dan de nieuwe pannen. Zo zie je meteen in welke staat de onderlaag was.",
+    "Goten en boeibekleding maken we van <a href=\"/zinkwerken\">zink</a>, op maat. Op een plat dak van een aanbouw of garage leggen we <a href=\"/epdm\">EPDM</a>, en losse of poreuze <a href=\"/dakpannen\">dakpannen</a> vervangen we ook apart. Zie je een vochtvlek? Lees dan over <a href=\"/lekkages\">lekkages</a> of laat het opsporen.",
+    "Wil je weten wat een nieuw dak kan opleveren aan subsidie voor <a href=\"/dakisolatie\">dakisolatie</a>? Doe de <a href=\"/subsidiecheck\">subsidiecheck</a>. Of begin met de gratis <a href=\"/dakscan\">dakscan</a>."
+  ],
+  "img": "img/zinken-goot-steiger.jpg",
+  "imgAlt": "Zinken dakgoot en witte boeibekleding langs een nieuw pannendak, gezien vanaf een steiger",
+  "faqTitel": "Vragen over je dak<br>in Beuningen",
+  "faq": [
+    {
+      "vraag": "Werken jullie in Beuningen?",
+      "antwoord": "Ja. Brück Dak en Zinkwerk zit in Ooij en Nicky komt ook in Beuningen kijken. Woon je ergens in de buurt? App of bel hem."
+    },
+    {
+      "vraag": "Wat kost een inspectie van mijn dak?",
+      "antwoord": "Niets. Nicky komt gratis en vrijblijvend kijken en vertelt je wat er nodig is. Daarna krijg je een offerte als je dat wilt."
+    },
+    {
+      "vraag": "Krijg ik garantie op het werk?",
+      "antwoord": "Ja, je krijgt 10 jaar garantie op het uitgevoerde werk."
+    },
+    {
+      "vraag": "Kan ik subsidie krijgen voor dakisolatie?",
+      "antwoord": "Vaak wel, via de ISDE. Met de subsidiecheck zie je in een minuut wat je ongeveer terugkrijgt."
+    },
+    {
+      "vraag": "Wat doe ik bij een lekkage?",
+      "antwoord": "App of bel Nicky. Een foto van de vlek of de plek waar het lekt helpt, dan kan hij alvast meekijken."
+    }
+  ],
+  "heroAlt": "Woning met een gestript dak met folie en panlatten, omringd door steigers en bomen aan een straat"
+}

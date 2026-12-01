@@ -1,0 +1,45 @@
+{
+  "slug": "dakdekker-wijchen",
+  "plaats": "Wijchen",
+  "volgorde": 13,
+  "seo": {
+    "title": "Dakdekker Wijchen: dak en zinkwerk | Brück Dak en Zinkwerk",
+    "description": "Dakdekker voor Wijchen: Brück Dak en Zinkwerk uit Ooij vervangt dakpannen, maakt zinkwerk op maat en legt EPDM op platte daken. Doe de gratis dakscan."
+  },
+  "h1": "Dakdekker<br>Wijchen",
+  "heroIntro": "Woon je in Wijchen, ten westen van Nijmegen? Nicky van Brück Dak en Zinkwerk uit Ooij komt zelf kijken en doet het werk ook zelf.",
+  "heroImg": "img/oranje-pannendak-woningen.jpg",
+  "label": "Dakdekker Wijchen",
+  "introTitel": "Dakwerk in Wijchen",
+  "alineas": [
+    "Wijchen ligt ten westen van Nijmegen. Veel woningen hebben een pannendak, vaak met een aanbouw, garage of dakkapel met een plat dak. Na jaren komen daar de bekende klachten: pannen die poreus worden, folie die verouderd is en zinkwerk dat bij de naden gaat lekken.",
+    "Wij vervangen <a href=\"/dakpannen\">dakpannen</a>, folie en panlatten en maken nieuw <a href=\"/zinkwerken\">zinkwerk</a> op maat, zoals goten, boeibekleding en kappen van dakkapellen. Een plat dak van een aanbouw of garage krijgt <a href=\"/epdm\">EPDM</a>, met nette randen en afvoeren.",
+    "Zie je een vlek aan het plafond of hoor je druppels? Zoek dan eerst uit waar het water binnenkomt, zie de pagina over <a href=\"/lekkages\">lekkages</a>. Nieuw dak nodig? Kijk dan ook naar <a href=\"/dakisolatie\">dakisolatie</a> en de <a href=\"/subsidiecheck\">subsidiecheck</a>. Of doe eerst de gratis <a href=\"/dakscan\">dakscan</a>."
+  ],
+  "img": "img/dakkapel-zwart-zink.jpg",
+  "imgAlt": "Dakkapel van zwart zinkwerk met hoge ramen en een voordeur tussen een zwart pannendak en bakstenen gevel",
+  "faqTitel": "Vragen over je dak<br>in Wijchen",
+  "faq": [
+    {
+      "vraag": "Werken jullie in Wijchen?",
+      "antwoord": "Ja. Brück Dak en Zinkwerk zit in Ooij en Nicky komt ook in Wijchen kijken. Woon je ergens in de buurt? App of bel hem."
+    },
+    {
+      "vraag": "Wat kost een inspectie van mijn dak?",
+      "antwoord": "Niets. Nicky komt gratis en vrijblijvend kijken en vertelt je wat er nodig is. Daarna krijg je een offerte als je dat wilt."
+    },
+    {
+      "vraag": "Krijg ik garantie op het werk?",
+      "antwoord": "Ja, je krijgt 10 jaar garantie op het uitgevoerde werk."
+    },
+    {
+      "vraag": "Kan ik subsidie krijgen voor dakisolatie?",
+      "antwoord": "Vaak wel, via de ISDE. Met de subsidiecheck zie je in een minuut wat je ongeveer terugkrijgt."
+    },
+    {
+      "vraag": "Wat doe ik bij een lekkage?",
+      "antwoord": "App of bel Nicky. Een foto van de vlek of de plek waar het lekt helpt, dan kan hij alvast meekijken."
+    }
+  ],
+  "heroAlt": "Twee aaneengebouwde woningen van baksteen met een oranje pannendak, zonnepanelen en een witte regenpijp"
+}
